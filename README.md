@@ -4,7 +4,7 @@ TransitX is an intelligent, unified platform designed to modernize urban mobilit
 
 ---
 
-## 🚀 Project Overview
+##  Project Overview
 
 The core mission of TransitX is to tackle the common pain points of urban commuting: unpredictability and congestion. The system doesn't just show you "where" the bus is; it uses AI-driven sentiment analysis to understand "how" the service is performing based on user feedback.
 
@@ -31,7 +31,7 @@ The core mission of TransitX is to tackle the common pain points of urban commut
 
 ---
 
-## 🧠 System Architecture
+## System Architecture
 
 ### 1. Backend & Database
 
@@ -88,14 +88,9 @@ npm start
 
 ---
 
-## 🚧 Limitations & Future Scope
+##  Limitations & Future Scope
 
 * **Data Sources:** Currently relies on simulated real-time data due to limited public API access in certain regions.
 * **Future Goal:** Integration of IoT sensors directly on transit vehicles for hyper-accurate crowd sensing.
 * **Expansion:** Incorporating micro-mobility options like e-scooters and bike-sharing.
 
----
-
-> **Note:** This project serves as a comprehensive demonstration of how AI and modern web architectures can solve complex logistics and urban mobility challenges.
-
-**Would you like me to help you draft the `requirements.txt` file or the SQL schema for this project?**
